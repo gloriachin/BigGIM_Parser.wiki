@@ -21,6 +21,10 @@ atrribute_type_id: biolink:p_value
 value_type_id: P-value; 
 
 
+change request body according to the new updates.
+parameter
+
+
 
 
 
