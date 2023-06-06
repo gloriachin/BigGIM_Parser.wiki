@@ -1,6 +1,6 @@
 Welcome to the BigGIM_Parser wiki!
 
-**tables of KG -> Parser **-> Biothing API (index; )
+**tables of KG -> Parser **-> Biothing API (index; ) --> SmartAPI/BiothingsAPI YAML with x-bte annotation
 Node -> predicates -> Node  (edge attribute: )
 source: array of sources;
 attribute: array of attributes;
